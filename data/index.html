@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TestTKW — ESP32-S3</title>
+  <link rel="stylesheet" href="/theme.css" />
+  <script src="/theme.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; background: var(--bg); color: var(--ink); }
+    a { color: var(--link); }
+    ul { line-height: 1.8; }
+    .card { background: var(--card); border: 1px solid var(--br); border-radius: 12px; padding: 1.25rem; max-width: 40rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>TestTKW</h1>
+    <p>Кастомная главная из LittleFS (<code>/index.html</code>) — подмена встроенной страницы TKWifiManager.</p>
+    <ul>
+      <li><a href="/wifi">Настройка Wi‑Fi</a></li>
+      <li><a href="/fs">Файловый менеджер</a></li>
+      <li><a href="/ota">OTA</a> (в т.ч. ESPConnect)</li>
+      <li><a href="/hello">GET /hello</a></li>
+      <li><a href="/api/chip">GET /api/chip</a></li>
+      <li>WebSocket: порт 81 (команды <code>ping</code>, <code>get-info</code>, …)</li>
+    </ul>
+  </div>
+</body>
+</html>
